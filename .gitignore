@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Node / React
+node_modules/
+dist/
+
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+
+# SO / IDE
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
